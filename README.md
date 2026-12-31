@@ -36,13 +36,7 @@
 ## 📊 GitHub 统计
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Xuding0829?style=flat-square&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/Xuding0829?style=flat-square&affiliations=OWNER&label=Stars" alt="Stars"/>
-  <img src="https://img.shields.io/github/last-commit/Xuding0829/Cato?style=flat-square&label=Last%20Commit" alt="Last Commit"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Xuding0829&locale=zh&hide_total_contributions=true" alt="GitHub Streak" width="480"/>
+  <img src="./assets/github-stats.svg" alt="GitHub 数据" width="860"/>
 </p>
 
 ## 📬 联系我
