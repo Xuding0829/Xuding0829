@@ -23,6 +23,7 @@
 
 | 项目 | 一句话 | 技术 |
 |---|---|---|
+| 🔐 **StockX** | A 股量化研究与盘中决策系统（私有项目）——**感兴趣可以联系我一起加入** | Java · Vue · TypeScript · Python |
 | [🐱 Cato](https://github.com/Xuding0829/Cato) | 一只住在微信里、只认识她一个人的猫——提醒、纪念日惊喜、能听懂人话 | Node.js · SQLite · LLM · 微信小程序 |
 | [🌱 SmartAgriculture](https://github.com/Xuding0829/SmartAgriculture) | 基于 Unity3D 的数字孪生大棚系统 ⭐5 | Unity3D |
 | [🌽 Corn](https://github.com/Xuding0829/Corn) | 基于 Three.js 的玉米果穗在线考种系统 | Three.js · JavaScript |
@@ -35,8 +36,13 @@
 ## 📊 GitHub 统计
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Xuding0829&show_icons=true&locale=cn&hide_title=true" alt="GitHub Stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xuding0829&layout=compact&locale=cn&hide_title=true" alt="Top Langs" height="150"/>
+  <img src="https://img.shields.io/github/followers/Xuding0829?style=flat-square&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/Xuding0829?style=flat-square&affiliations=OWNER&label=Stars" alt="Stars"/>
+  <img src="https://img.shields.io/github/last-commit/Xuding0829/Cato?style=flat-square&label=Last%20Commit" alt="Last Commit"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Xuding0829&locale=zh&hide_total_contributions=true" alt="GitHub Streak" width="480"/>
 </p>
 
 ## 📬 联系我
@@ -47,5 +53,5 @@
 ---
 
 <p align="center">
-  「功能越多越像工具，越像工具就越不像礼物。」——出自 [Cato](https://github.com/Xuding0829/Cato) 的设计笔记 🐾
+  保持好奇，写点有趣的东西。欢迎逛逛，觉得有意思就给个 ⭐ 🐾
 </p>
